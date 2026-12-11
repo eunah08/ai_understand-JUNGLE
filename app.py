@@ -1,8 +1,10 @@
 # Day 1 - Flask 서버. 위에서부터 하나씩 직접 작성하고, 하나 끝날 때마다 실행해 보기.
 
 # TODO 1. 필요한 도구 가져오기 (Flask, 그리고 db.py에서 만든 것)
+from flask import Flask
 
 # TODO 2. Flask 앱 만들기
+app = Flask(__name__)   
 
 # TODO 3. 화면 주소 3개: 목록, 상세, 작성 (templates 폴더의 HTML을 보여주기)
 #   확인: 브라우저에서 화면 3개가 열린다
@@ -24,3 +26,5 @@
 #   할 일: 그 게시글의 댓글 목록에 하나 추가
 
 # TODO 8. 서버 실행하기
+if __name__ == "__main__" :
+    app.run()
